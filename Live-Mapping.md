@@ -37,7 +37,7 @@ func locationDidUpdate() {
 }
 ```
 
-### Example
-
+### Reference Screenshot
+![live_tracking](https://user-images.githubusercontent.com/2284832/50739439-a5295d80-119d-11e9-809a-bda20e0821fd.gif)
 
 
