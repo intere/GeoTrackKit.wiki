@@ -6,11 +6,17 @@
 # Integrating `GeoTrackKit`
 
 ## Overview
-1. Register with NotificationCenter for the `Notification.Name.GeoTrackKit.didUpdateLocations` notification
-2. When you catch that event, get the current track with `GeoTrackManager.shared.track`
-3. Optionally, compute stats about that track: `GeoTrackAnalyzer(track: GeoTrackManager.shared.track).calculate()`
+1. Import `GeoTrackKit`
+2. Register with NotificationCenter for the `Notification.Name.GeoTrackKit.didUpdateLocations` notification
+3. When you catch that event, get the current track with `GeoTrackManager.shared.track`
+4. Optionally, compute stats about that track: `GeoTrackAnalyzer(track: GeoTrackManager.shared.track).calculate()`
 
 ### Code Examples:
+
+Importing GeoTrackKit:
+```swift
+import GeoTrackKit
+```
 
 Registering with Notification Center:
 ```swift
